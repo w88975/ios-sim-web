@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test & coverage
+coverage/
+.nyc_output/
+
+# Caches
+.cache/
+.turbo/
+.eslintcache
+*.tmp
+*.temp
+
+# Vite (often under workspace node_modules)
+**/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (optional — remove if team commits shared settings)
+.idea/
+
+# Xcode / Swift (helpers or future native tooling)
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# MCP / AI assistant local state (omit if you want these versioned)
+.omc/
+
+# Claude Code local overrides
+.claude/settings.local.json

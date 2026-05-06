@@ -1,0 +1,28 @@
+{
+  "name": "node-ios-simulator-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Node.js library for controlling iOS simulators - screen capture, device management, and touch input",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "files": [
+    "dist",
+    "helpers"
+  ],
+  "license": "MIT"
+}

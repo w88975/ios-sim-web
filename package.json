@@ -1,0 +1,24 @@
+{
+  "name": "ios-sim-web",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "node-ios-simulator-core",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w node-ios-simulator-core && npm run build -w server && npm run build -w web",
+    "build:core": "npm run build -w node-ios-simulator-core",
+    "build:server": "npm run build -w server",
+    "build:web": "npm run build -w web",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.0"
+  }
+}
